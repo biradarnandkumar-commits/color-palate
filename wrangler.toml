@@ -1,0 +1,12 @@
+name = "neorise"
+compatibility_date = "2026-08-01"
+pages_build_output_dir = "dist"
+
+# Environment variables the client bundle needs at build time. Set the
+# real values in the Cloudflare Pages dashboard (Settings > Environment
+# variables) — do NOT commit actual keys here. The anon key is safe to
+# expose client-side (that's what RLS in supabase-migration.sql is for);
+# never put the Supabase service_role key in a client-facing var.
+[vars]
+VITE_SUPABASE_URL = ""
+VITE_SUPABASE_ANON_KEY = ""
